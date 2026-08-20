@@ -26,4 +26,9 @@ public class PingController {
         pong.put("pong", "Hello, World!");
         return pong;
     }
+
+    @GetMapping("/welcome")
+    public String greeting(){
+        return "Hello Rohit, AWS cicd example working fine.";
+    }
 }
