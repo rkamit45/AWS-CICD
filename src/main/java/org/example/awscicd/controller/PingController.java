@@ -6,9 +6,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.config.annotation.EnableWebMvc;
 
-import java.util.HashMap;
-import java.util.Map;
-
 
 @RestController
 @RequestMapping(path = "/")
@@ -20,6 +17,7 @@ public class PingController {
         return "OK";
     }
 
+/*
     @GetMapping("/ping")
     public Map<String, String> ping() {
         Map<String, String> pong = new HashMap<>();
@@ -27,6 +25,7 @@ public class PingController {
         return pong;
     }
 
+*/
     @GetMapping("/welcome")
     public String greeting(){
         return "Hello Rohit, AWS cicd example working fine.";
